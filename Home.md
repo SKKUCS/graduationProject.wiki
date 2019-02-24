@@ -12,6 +12,6 @@ Welcome to the graduationProject wiki!
 [8. NES Py](https://pypi.org/project/nes-py/)<br>
 [9. 마리오 feature 설명](https://www.youtube.com/watch?v=_FQJEzJ_cQw)<br>
 [10. 마리오 기말과제](http://gabegrand.com/files/super_mario_rl.pdf)<br>
-[11. mdp 학습](https://www.youtube.com/playlist?list=PLFze15KrfxbHg1O4EkM87pXvKCHNqaC6z)
+[11. mdp 학습](https://www.youtube.com/playlist?list=PLFze15KrfxbHg1O4EkM87pXvKCHNqaC6z)<br>
 [12. mdp 학습2](https://dnddnjs.gitbooks.io/rl/content/index.html)
 
